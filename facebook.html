@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 40px;
+        }
+        
+        .left-section {
+            width: 400px;
+        }
+        
+        .facebook-logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: #1877f2;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 28px;
+            font-weight: 300;
+            color: #000;
+            margin-bottom: 20px;
+        }
+        
+        .tagline-text {
+            font-size: 15px;
+            color: #65676b;
+            line-height: 1.6;
+        }
+        
+        .right-section {
+            width: 360px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .login-form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border: 1px solid #d0d2d6;
+            border-radius: 5px;
+            font-size: 15px;
+            color: #000;
+        }
+        
+        .login-form input::placeholder {
+            color: #ccc;
+        }
+        
+        .login-form input:focus {
+            outline: none;
+            border: 1px solid #1877f2;
+        }
+        
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 15px;
+            transition: background-color 0.3s;
+        }
+        
+        .login-btn:hover {
+            background-color: #165ec7;
+        }
+        
+        .forgot-password {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .forgot-password a {
+            color: #1877f2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+        
+        .divider {
+            border-top: 1px solid #d0d2d6;
+            margin: 15px 0;
+        }
+        
+        .signup-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #31a24c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .signup-btn:hover {
+            background-color: #289139;
+        }
+        
+        .footer-text {
+            text-align: center;
+            font-size: 12px;
+            color: #65676b;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="facebook-logo">facebook</div>
+            <div class="tagline">Connect with friends and the<br>world around you on Facebook.</div>
+            <p class="tagline-text">Find friends, discover content, and keep up with the latest stories on Facebook.</p>
+        </div>
+        
+        <div class="right-section">
+            <form class="login-form">
+                <input type="email" placeholder="Email address or phone number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-btn">Log In</button>
+                <div class="forgot-password">
+                    <a href="#">Forgotten password?</a>
+                </div>
+                <div class="divider"></div>
+                <button type="button" class="signup-btn">Create New Facebook Account</button>
+            </form>
+            <div class="footer-text">
+                <p>This is a demo login page for educational purposes.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
